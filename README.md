@@ -16,14 +16,14 @@ A simple, lightweight Kanban project management desktop app built with Electron.
 ## Quick Start
 
 ### Download (Recommended)
-1. Download the latest `Kanban-Portable-<version>.exe` from [Releases](https://github.com/yourusername/kanban-desktop/releases)
+1. Download the latest `Kanban-Portable-<version>.exe` from [Releases](https://github.com/yashvardhanpandey11-maker/Kaban-Project-Tracker/releases)
 2. Run it — no installation needed
 
 ### Run from Source
 ```bash
 # Clone the repo
-git clone https://github.com/yourusername/kanban-desktop.git
-cd kanban-desktop
+git clone https://github.com/yashvardhanpandey11-maker/Kaban-Project-Tracker.git
+cd Kaban-Project-Tracker
 
 # Install dependencies
 npm install

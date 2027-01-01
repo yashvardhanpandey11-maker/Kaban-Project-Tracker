@@ -21,11 +21,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/kanban-desktop.git"
+    "url": "https://github.com/yashvardhanpandey11-maker/Kaban-Project-Tracker.git"
   },
-  "homepage": "https://github.com/yourusername/kanban-desktop#readme",
+  "homepage": "https://github.com/yashvardhanpandey11-maker/Kaban-Project-Tracker#readme",
   "bugs": {
-    "url": "https://github.com/yourusername/kanban-desktop/issues"
+    "url": "https://github.com/yashvardhanpandey11-maker/Kaban-Project-Tracker/issues"
   },
   "devDependencies": {
     "electron": "^30.5.1",
