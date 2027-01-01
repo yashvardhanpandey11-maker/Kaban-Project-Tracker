@@ -1,0 +1,60 @@
+{
+  "name": "kanban-desktop",
+  "version": "1.0.0",
+  "description": "A simple Kanban project management app built with Electron. Features: 3 columns (To do, Doing, Done), task CRUD, drag-and-drop, due dates, labels, localStorage persistence.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --disable-gpu",
+    "build": "electron-builder --win portable --x64",
+    "build:dir": "electron-builder --win --x64 --dir",
+    "pack": "electron-builder --win portable --x64 --dir"
+  },
+  "keywords": [
+    "kanban",
+    "project-management",
+    "electron",
+    "task-manager",
+    "desktop-app"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/kanban-desktop.git"
+  },
+  "homepage": "https://github.com/yourusername/kanban-desktop#readme",
+  "bugs": {
+    "url": "https://github.com/yourusername/kanban-desktop/issues"
+  },
+  "devDependencies": {
+    "electron": "^30.5.1",
+    "electron-builder": "^24.13.3",
+    "sharp": "^0.35.6"
+  },
+  "build": {
+    "appId": "com.kanban.desktop",
+    "productName": "Kanban Project Manager",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "index.html",
+      "assets/**/*"
+    ],
+    "win": {
+      "target": "portable",
+      "icon": "assets/icon.ico",
+      "forceCodeSigning": false
+    },
+    "portable": {
+      "artifactName": "Kanban-Portable-${version}.exe"
+    },
+    "generateUpdatesFilesForAllChannels": false
+  },
+  "allowScripts": {
+    "electron@30.5.1": true
+  }
+}
