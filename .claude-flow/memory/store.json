@@ -1,0 +1,293 @@
+{
+  "entries": {
+    "cmd-1798869009600": {
+      "key": "cmd-1798869009600",
+      "value": "{\"command\":\"ls -la tasks.json 2>/dev/null || echo \\\"tasks.json not created yet\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2027-01-02T05:50:09.600Z",
+      "lastAccessed": "2027-01-02T05:50:09.600Z",
+      "accessCount": 0,
+      "expiresAt": "2027-02-01T05:50:09.600Z"
+    },
+    "cmd-1798869012886": {
+      "key": "cmd-1798869012886",
+      "value": "{\"command\":\"npm run dev\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2027-01-02T05:50:12.886Z",
+      "lastAccessed": "2027-01-02T05:50:12.886Z",
+      "accessCount": 0,
+      "expiresAt": "2027-02-01T05:50:12.886Z"
+    },
+    "cmd-1798869014322": {
+      "key": "cmd-1798869014322",
+      "value": "{\"command\":\"cat tasks.json 2>/dev/null || echo \\\"No tasks.json yet (create a task in the app first)\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2027-01-02T05:50:14.322Z",
+      "lastAccessed": "2027-01-02T05:50:14.322Z",
+      "accessCount": 0,
+      "expiresAt": "2027-02-01T05:50:14.322Z"
+    },
+    "cmd-1798869675685": {
+      "key": "cmd-1798869675685",
+      "value": "{\"command\":\"ls -F\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2027-01-02T06:01:15.685Z",
+      "lastAccessed": "2027-01-02T06:01:15.685Z",
+      "accessCount": 0,
+      "expiresAt": "2027-02-01T06:01:15.685Z"
+    },
+    "cmd-1798869684449": {
+      "key": "cmd-1798869684449",
+      "value": "{\"command\":\"ls -la .claude/ 2>/dev/null || echo \\\"Directory doesn't exist\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2027-01-02T06:01:24.449Z",
+      "lastAccessed": "2027-01-02T06:01:24.449Z",
+      "accessCount": 0,
+      "expiresAt": "2027-02-01T06:01:24.449Z"
+    },
+    "cmd-1798869954016": {
+      "key": "cmd-1798869954016",
+      "value": "{\"command\":\"npm run build\",\"exitCode\":1,\"success\":false}",
+      "namespace": "commands",
+      "storedAt": "2027-01-02T06:05:54.016Z",
+      "lastAccessed": "2027-01-02T06:05:54.016Z",
+      "accessCount": 0,
+      "expiresAt": "2027-02-01T06:05:54.016Z"
+    },
+    "cmd-1798869982497": {
+      "key": "cmd-1798869982497",
+      "value": "{\"command\":\"npm run build:dir\",\"exitCode\":1,\"success\":false}",
+      "namespace": "commands",
+      "storedAt": "2027-01-02T06:06:22.497Z",
+      "lastAccessed": "2027-01-02T06:06:22.497Z",
+      "accessCount": 0,
+      "expiresAt": "2027-02-01T06:06:22.497Z"
+    },
+    "cmd-1798870015729": {
+      "key": "cmd-1798870015729",
+      "value": "{\"command\":\"npm run dev\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2027-01-02T06:06:55.729Z",
+      "lastAccessed": "2027-01-02T06:06:55.729Z",
+      "accessCount": 0,
+      "expiresAt": "2027-02-01T06:06:55.729Z"
+    },
+    "cmd-1798870031619": {
+      "key": "cmd-1798870031619",
+      "value": "{\"command\":\"rm -rf \\\"C:\\\\Users\\\\Zylox\\\\AppData\\\\Local\\\\electron-builder\\\\Cache\\\\winCodeSign\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2027-01-02T06:07:11.619Z",
+      "lastAccessed": "2027-01-02T06:07:11.619Z",
+      "accessCount": 0,
+      "expiresAt": "2027-02-01T06:07:11.619Z"
+    },
+    "cmd-1798870056820": {
+      "key": "cmd-1798870056820",
+      "value": "{\"command\":\"npm run build 2>&1 | head -100\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2027-01-02T06:07:36.820Z",
+      "lastAccessed": "2027-01-02T06:07:36.820Z",
+      "accessCount": 0,
+      "expiresAt": "2027-02-01T06:07:36.820Z"
+    },
+    "cmd-1798870090303": {
+      "key": "cmd-1798870090303",
+      "value": "{\"command\":\"npm run build 2>&1 | head -100\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2027-01-02T06:08:10.303Z",
+      "lastAccessed": "2027-01-02T06:08:10.303Z",
+      "accessCount": 0,
+      "expiresAt": "2027-02-01T06:08:10.303Z"
+    },
+    "cmd-1798870120220": {
+      "key": "cmd-1798870120220",
+      "value": "{\"command\":\"npm run build 2>&1 | head -100\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2027-01-02T06:08:40.220Z",
+      "lastAccessed": "2027-01-02T06:08:40.220Z",
+      "accessCount": 0,
+      "expiresAt": "2027-02-01T06:08:40.220Z"
+    },
+    "cmd-1798870149570": {
+      "key": "cmd-1798870149570",
+      "value": "{\"command\":\"npm run build 2>&1 | head -100\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2027-01-02T06:09:09.570Z",
+      "lastAccessed": "2027-01-02T06:09:09.570Z",
+      "accessCount": 0,
+      "expiresAt": "2027-02-01T06:09:09.570Z"
+    },
+    "cmd-1798870183630": {
+      "key": "cmd-1798870183630",
+      "value": "{\"command\":\"npm run build 2>&1 | head -150\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2027-01-02T06:09:43.630Z",
+      "lastAccessed": "2027-01-02T06:09:43.630Z",
+      "accessCount": 0,
+      "expiresAt": "2027-02-01T06:09:43.630Z"
+    },
+    "cmd-1798870211598": {
+      "key": "cmd-1798870211598",
+      "value": "{\"command\":\"npm run build:dir 2>&1 | head -150\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2027-01-02T06:10:11.598Z",
+      "lastAccessed": "2027-01-02T06:10:11.598Z",
+      "accessCount": 0,
+      "expiresAt": "2027-02-01T06:10:11.598Z"
+    },
+    "cmd-1798870255317": {
+      "key": "cmd-1798870255317",
+      "value": "{\"command\":\"npm run pack 2>&1 | head -200\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2027-01-02T06:10:55.317Z",
+      "lastAccessed": "2027-01-02T06:10:55.317Z",
+      "accessCount": 0,
+      "expiresAt": "2027-02-01T06:10:55.317Z"
+    },
+    "cmd-1798870273313": {
+      "key": "cmd-1798870273313",
+      "value": "{\"command\":\"npm run pack 2>&1 | head -100\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2027-01-02T06:11:13.313Z",
+      "lastAccessed": "2027-01-02T06:11:13.313Z",
+      "accessCount": 0,
+      "expiresAt": "2027-02-01T06:11:13.313Z"
+    },
+    "cmd-1798870290788": {
+      "key": "cmd-1798870290788",
+      "value": "{\"command\":\"npm run pack 2>&1 | head -200\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2027-01-02T06:11:30.788Z",
+      "lastAccessed": "2027-01-02T06:11:30.788Z",
+      "accessCount": 0,
+      "expiresAt": "2027-02-01T06:11:30.788Z"
+    },
+    "cmd-1798870306200": {
+      "key": "cmd-1798870306200",
+      "value": "{\"command\":\"npm run pack 2>&1 | head -200\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2027-01-02T06:11:46.200Z",
+      "lastAccessed": "2027-01-02T06:11:46.200Z",
+      "accessCount": 0,
+      "expiresAt": "2027-02-01T06:11:46.200Z"
+    },
+    "cmd-1798870334242": {
+      "key": "cmd-1798870334242",
+      "value": "{\"command\":\"npm run pack 2>&1 | head -200\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2027-01-02T06:12:14.242Z",
+      "lastAccessed": "2027-01-02T06:12:14.242Z",
+      "accessCount": 0,
+      "expiresAt": "2027-02-01T06:12:14.242Z"
+    },
+    "cmd-1798870349642": {
+      "key": "cmd-1798870349642",
+      "value": "{\"command\":\"npm run pack 2>&1 | head -200\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2027-01-02T06:12:29.642Z",
+      "lastAccessed": "2027-01-02T06:12:29.642Z",
+      "accessCount": 0,
+      "expiresAt": "2027-02-01T06:12:29.642Z"
+    },
+    "cmd-1798870372046": {
+      "key": "cmd-1798870372046",
+      "value": "{\"command\":\"npm run pack 2>&1 | head -200\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2027-01-02T06:12:52.046Z",
+      "lastAccessed": "2027-01-02T06:12:52.046Z",
+      "accessCount": 0,
+      "expiresAt": "2027-02-01T06:12:52.046Z"
+    },
+    "cmd-1798870414540": {
+      "key": "cmd-1798870414540",
+      "value": "{\"command\":\"npm run pack 2>&1 | head -200\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2027-01-02T06:13:34.540Z",
+      "lastAccessed": "2027-01-02T06:13:34.540Z",
+      "accessCount": 0,
+      "expiresAt": "2027-02-01T06:13:34.540Z"
+    },
+    "cmd-1798870446999": {
+      "key": "cmd-1798870446999",
+      "value": "{\"command\":\"CSC_IDENTITY_AUTO_DISCOVERY=false npm run pack 2>&1 | head -200\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2027-01-02T06:14:06.999Z",
+      "lastAccessed": "2027-01-02T06:14:06.999Z",
+      "accessCount": 0,
+      "expiresAt": "2027-02-01T06:14:06.999Z"
+    },
+    "cmd-1798870466836": {
+      "key": "cmd-1798870466836",
+      "value": "{\"command\":\"npm run pack 2>&1 | head -200\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2027-01-02T06:14:26.836Z",
+      "lastAccessed": "2027-01-02T06:14:26.836Z",
+      "accessCount": 0,
+      "expiresAt": "2027-02-01T06:14:26.836Z"
+    },
+    "cmd-1798870500423": {
+      "key": "cmd-1798870500423",
+      "value": "{\"command\":\"npm run pack 2>&1 | head -200\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2027-01-02T06:15:00.423Z",
+      "lastAccessed": "2027-01-02T06:15:00.423Z",
+      "accessCount": 0,
+      "expiresAt": "2027-02-01T06:15:00.423Z"
+    },
+    "cmd-1798870530954": {
+      "key": "cmd-1798870530954",
+      "value": "{\"command\":\"npm run build:dir 2>&1 | head -200\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2027-01-02T06:15:30.954Z",
+      "lastAccessed": "2027-01-02T06:15:30.954Z",
+      "accessCount": 0,
+      "expiresAt": "2027-02-01T06:15:30.954Z"
+    },
+    "cmd-1798870574374": {
+      "key": "cmd-1798870574374",
+      "value": "{\"command\":\"npm install --save-dev electron-packager 2>&1\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2027-01-02T06:16:14.374Z",
+      "lastAccessed": "2027-01-02T06:16:14.374Z",
+      "accessCount": 0,
+      "expiresAt": "2027-02-01T06:16:14.374Z"
+    },
+    "cmd-1798870687192": {
+      "key": "cmd-1798870687192",
+      "value": "{\"command\":\"npx electron-packager . KanbanTracker --platform=win32 --arch=x64 --electron-version=30.5.1 --out=dist --overwrite 2>&1\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2027-01-02T06:18:07.192Z",
+      "lastAccessed": "2027-01-02T06:18:07.192Z",
+      "accessCount": 0,
+      "expiresAt": "2027-02-01T06:18:07.192Z"
+    },
+    "cmd-1798870697536": {
+      "key": "cmd-1798870697536",
+      "value": "{\"command\":\"ls -la dist/\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2027-01-02T06:18:17.536Z",
+      "lastAccessed": "2027-01-02T06:18:17.536Z",
+      "accessCount": 0,
+      "expiresAt": "2027-02-01T06:18:17.536Z"
+    },
+    "cmd-1798889507714": {
+      "key": "cmd-1798889507714",
+      "value": "{\"command\":\"ls -la \\\"dist/win-unpacked/\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2027-01-02T11:31:47.714Z",
+      "lastAccessed": "2027-01-02T11:31:47.714Z",
+      "accessCount": 0,
+      "expiresAt": "2027-02-01T11:31:47.714Z"
+    },
+    "cmd-1798889512599": {
+      "key": "cmd-1798889512599",
+      "value": "{\"command\":\"cat \\\"dist/win-unpacked/tasks.json\\\"\",\"exitCode\":0,\"success\":true}",
+      "namespace": "commands",
+      "storedAt": "2027-01-02T11:31:52.599Z",
+      "lastAccessed": "2027-01-02T11:31:52.599Z",
+      "accessCount": 0,
+      "expiresAt": "2027-02-01T11:31:52.599Z"
+    }
+  },
+  "version": "3.0.0"
+}

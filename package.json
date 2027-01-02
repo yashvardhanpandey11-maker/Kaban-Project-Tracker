@@ -6,7 +6,7 @@
   "scripts": {
     "start": "electron .",
     "dev": "electron . --disable-gpu",
-    "build": "electron-builder --win portable --x64",
+    "build": "electron-builder --win nsis --x64",
     "build:dir": "electron-builder --win --x64 --dir",
     "pack": "electron-builder --win portable --x64 --dir"
   },
@@ -30,6 +30,7 @@
   "devDependencies": {
     "electron": "^30.5.1",
     "electron-builder": "^24.13.3",
+    "electron-packager": "^17.1.2",
     "sharp": "^0.35.6"
   },
   "build": {
@@ -45,9 +46,26 @@
       "assets/**/*"
     ],
     "win": {
-      "target": "portable",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
       "icon": "assets/icon.ico",
-      "forceCodeSigning": false
+      "forceCodeSigning": false,
+      "verifyUpdateCodeSignature": false,
+      "signingHashAlgorithms": [
+        "sha256"
+      ]
     },
     "portable": {
       "artifactName": "Kanban-Portable-${version}.exe"
